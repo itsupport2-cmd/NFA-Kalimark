@@ -1,0 +1,9 @@
+{
+  "appId": "com.kalimark.nfa",
+  "appName": "NFA",
+  "webDir": "www",
+  "server": {
+    "url": "https://kalimarkbovonto.in/nfa/auth/login.php",
+    "cleartext": false
+  }
+}
